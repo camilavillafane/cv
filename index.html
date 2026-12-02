@@ -6,18 +6,18 @@
   <title>Camila Villafañe — Técnica en Desarrollo Web</title>
   <meta name="description" content="Portfolio de Camila Villafañe, Técnica en Desarrollo Web (UNER). HTML, CSS, JavaScript, TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar, plataforma de gestión de turnos y reservas.">
   <meta name="author" content="Camila Villafañe">
-  <meta name="theme-color" content="#F5F2EC">
-  <link rel="canonical" href="https://camilavillafane.github.io/cv/">
-  <link rel="alternate" hreflang="es" href="https://camilavillafane.github.io/cv/">
-  <link rel="alternate" hreflang="en" href="https://camilavillafane.github.io/cv/?lang=en">
-  <link rel="alternate" hreflang="x-default" href="https://camilavillafane.github.io/cv/">
+  <meta name="theme-color" content="#D9D2CC">
+  <link rel="canonical" href="https://camilavillafane.vercel.app/">
+  <link rel="alternate" hreflang="es" href="https://camilavillafane.vercel.app/">
+  <link rel="alternate" hreflang="en" href="https://camilavillafane.vercel.app/?lang=en">
+  <link rel="alternate" hreflang="x-default" href="https://camilavillafane.vercel.app/">
 
   <!-- Open Graph / redes sociales -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://camilavillafane.github.io/cv/">
+  <meta property="og:url" content="https://camilavillafane.vercel.app/">
   <meta property="og:title" content="Camila Villafañe — Técnica en Desarrollo Web">
   <meta property="og:description" content="TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar, plataforma de gestión de turnos y reservas.">
-  <meta property="og:image" content="https://camilavillafane.github.io/cv/assets/img/og-image.jpg">
+  <meta property="og:image" content="https://camilavillafane.vercel.app/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Camila Villafañe, Técnica en Desarrollo Web">
@@ -26,7 +26,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Camila Villafañe — Técnica en Desarrollo Web">
   <meta name="twitter:description" content="TypeScript, Angular, NestJS y PostgreSQL. Creadora de Appointar.">
-  <meta name="twitter:image" content="https://camilavillafane.github.io/cv/assets/img/og-image.jpg">
+  <meta name="twitter:image" content="https://camilavillafane.vercel.app/assets/img/og-image.jpg">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -43,8 +43,8 @@
     "@type": "Person",
     "name": "Camila Villafañe",
     "jobTitle": "Técnica en Desarrollo Web",
-    "url": "https://camilavillafane.github.io/cv/",
-    "image": "https://camilavillafane.github.io/cv/assets/img/camila.jpg",
+    "url": "https://camilavillafane.vercel.app/",
+    "image": "https://camilavillafane.vercel.app/assets/img/camila.jpg",
     "email": "mailto:camivillaf07@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Concordia", "addressRegion": "Entre Ríos", "addressCountry": "AR" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad Nacional de Entre Ríos" },
@@ -350,41 +350,25 @@
             </div>
           </div>
 
-          <!-- Ilustración del producto (hecha en HTML/CSS, no es una captura) -->
-          <div class="feature-visual reveal" aria-hidden="true">
+          <!-- Captura real de appointar.com dentro de un marco de navegador -->
+          <div class="feature-visual reveal">
             <div class="mock">
               <div class="mock-bar">
                 <span class="mock-dots"><i></i><i></i><i></i></span>
                 <span class="mock-url mono">appointar.com</span>
               </div>
-              <div class="mock-body">
-                <aside class="mock-side">
-                  <span class="mock-logo"></span>
-                  <span class="mock-nav is-active"></span>
-                  <span class="mock-nav"></span>
-                  <span class="mock-nav"></span>
-                  <span class="mock-nav"></span>
-                </aside>
-                <div class="mock-main">
-                  <div class="mock-head">
-                    <span class="mock-h" data-i18n="mock.agenda">Agenda</span>
-                    <span class="mock-pill" data-i18n="mock.week">Esta semana</span>
-                  </div>
-                  <div class="mock-cal">
-                    <span class="d" data-i18n="mock.mon">L</span><span class="d" data-i18n="mock.tue">M</span><span class="d" data-i18n="mock.wed">X</span><span class="d" data-i18n="mock.thu">J</span><span class="d" data-i18n="mock.fri">V</span>
-                    <span class="slot s1"></span><span class="slot"></span><span class="slot s2"></span><span class="slot"></span><span class="slot s3"></span>
-                    <span class="slot"></span><span class="slot s2"></span><span class="slot"></span><span class="slot s1"></span><span class="slot"></span>
-                    <span class="slot s3"></span><span class="slot"></span><span class="slot s1"></span><span class="slot s2"></span><span class="slot"></span>
-                    <span class="slot"></span><span class="slot s1"></span><span class="slot"></span><span class="slot"></span><span class="slot s2"></span>
-                  </div>
-                </div>
-              </div>
+              <picture class="mock-shot">
+                <source type="image/webp" srcset="assets/img/appointar-800.webp 800w, assets/img/appointar.webp 1400w" sizes="(max-width: 900px) 92vw, 640px">
+                <img src="assets/img/appointar.jpg" srcset="assets/img/appointar-800.jpg 800w, assets/img/appointar.jpg 1400w" sizes="(max-width: 900px) 92vw, 640px"
+                     width="1400" height="587" loading="lazy" decoding="async"
+                     alt="Página de inicio de Appointar: reservas de turnos online para negocios" data-i18n-attr="alt:projects.shotAlt">
+              </picture>
             </div>
-            <div class="float-card fc-pay">
+            <div class="float-card fc-pay" aria-hidden="true">
               <span class="fc-ico"><svg class="icon"><use href="#i-card"/></svg></span>
               <span><b data-i18n="mock.payT">Seña recibida</b><small>Mercado Pago</small></span>
             </div>
-            <div class="float-card fc-points">
+            <div class="float-card fc-points" aria-hidden="true">
               <span class="fc-ico fc-ico--accent"><svg class="icon"><use href="#i-star"/></svg></span>
               <span><b>+120 pts</b><small data-i18n="mock.pointsS">Cliente frecuente</small></span>
             </div>
